@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>drive-gateway: Privacy policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Privacy policy</h1>
+  <p>Last updated: 31 December 2026.</p>
+  <p>drive-gateway is a personal tool that runs on its owner's own computer. Its
+  developer operates no server for it and receives no data from it.</p>
+
+  <h2>Google access</h2>
+  <p>The tool asks for the Google Drive scope
+  (<code>https://www.googleapis.com/auth/drive</code>). That scope covers the
+  signed-in account's Drive. The tool itself only lists, reads, creates and
+  replaces files inside the one folder set in its configuration.</p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li>The Google refresh token: in the operating system's credential store on
+    the owner's computer.</li>
+    <li>Digests of the local access keys, and the configuration: in files on that
+    computer.</li>
+    <li>An activity log (which local program did what, and file paths): in a
+    size-limited log file on that computer.</li>
+  </ul>
+  <p>The tool does not keep copies of file contents.</p>
+
+  <h2>Sharing</h2>
+  <p>The tool sends data only between Google Drive and programs on the owner's
+  computer that hold an access key. Those programs, which may include AI agents,
+  can send what they read to their own providers, under those providers' terms.
+  The owner decides which programs get a key. No data is sold or used for
+  advertising.</p>
+
+  <h2>Removing access and data</h2>
+  <p>Access can be revoked at any time at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  Deleting the stored credential, configuration and log files removes the local
+  data.</p>
+
+  <h2>Contact</h2>
+  <p>Use the support email address shown on the Google consent screen.</p>
+  <p><a href="index.html">About drive-gateway</a></p>
+</body>
+</html>
